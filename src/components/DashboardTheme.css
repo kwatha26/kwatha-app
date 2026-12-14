@@ -1,0 +1,58 @@
+.dashboard-app{
+  --orange:var(--theme-accent,#f97316);
+  --theme-page:color-mix(in srgb,var(--theme-accent,#f97316) 7%,#101010);
+  --theme-surface:color-mix(in srgb,var(--theme-accent,#f97316) 8%,#191817);
+  --theme-raised:color-mix(in srgb,var(--theme-accent,#f97316) 13%,#211e1a);
+  --theme-soft:color-mix(in srgb,var(--theme-accent,#f97316) 17%,#241f1a);
+  --theme-border:color-mix(in srgb,var(--theme-accent,#f97316) 20%,#302d29);
+  --theme-foreground:#f4f1ed;
+  --theme-secondary:#aaa39a;
+  background:radial-gradient(ellipse at 50% -12%,var(--theme-raised),transparent 48%),var(--theme-page);
+  color:var(--theme-foreground);
+}
+.dashboard-app :is(.dashboard-header,.hamburger-button,.rail-card,.service-card,.activity-empty,.request-list,.notification-card,.profile-card,.settings-card,.empty-card,.large-empty,.dashboard-search,.aside-help,.service-modal,.bottom-nav,.menu-drawer){
+  border-color:var(--theme-border);
+  background-color:var(--theme-surface);
+}
+.dashboard-app .dashboard-header{background-color:color-mix(in srgb,var(--theme-surface) 88%,transparent)}
+.dashboard-app .welcome-banner{border-color:var(--theme-border);background:linear-gradient(110deg,var(--theme-raised),var(--theme-soft) 68%,color-mix(in srgb,var(--theme-accent) 24%,var(--theme-surface)))}
+.dashboard-app .banner-art{background:linear-gradient(140deg,color-mix(in srgb,var(--theme-accent) 72%,white),var(--theme-accent))}
+.dashboard-app :is(.rail-note,.aside-tip,.aside-progress){border-color:var(--theme-border);background:var(--theme-raised)}
+.dashboard-app :is(.service-icon,.rail-service>span:first-child,.rail-note-icon,.help-icon,.notification-icon,.request-symbol,.activity-empty-icon,.large-empty>span){background:var(--theme-soft);color:var(--theme-accent)}
+.dashboard-app :is(.menu-item.active,.menu-item:hover,.surface-options button.selected){border-color:var(--theme-border);background:var(--theme-soft)}
+.dashboard-app :is(.settings-account-summary,.settings-row,.settings-toggle,.request-row){border-color:var(--theme-border)}
+.dashboard-app :is(.settings-input-row input,.surface-options button,.custom-color-label input,.menu-drawer-heading button){border-color:var(--theme-border);background:var(--theme-page)}
+.dashboard-app .settings-feedback{border-color:color-mix(in srgb,var(--theme-accent) 32%,var(--theme-border));background:var(--theme-soft);color:var(--theme-foreground)}
+.dashboard-app .security-settings>button{border-color:color-mix(in srgb,var(--theme-accent) 34%,var(--theme-border));background:var(--theme-soft);color:var(--theme-accent)}
+.dashboard-app .request-status{border-color:color-mix(in srgb,var(--theme-accent) 24%,var(--theme-border));background:var(--theme-soft);color:var(--theme-accent)}
+.dashboard-app :is(.tip-lines,.tip-lines i){border-color:var(--theme-border)}
+.dashboard-app .bottom-nav{background-color:color-mix(in srgb,var(--theme-surface) 94%,transparent)}
+.dashboard-app .hamburger-button{border-radius:12px}
+.dashboard-app .settings-section-heading h2,.dashboard-app .settings-account-summary strong,.dashboard-app .settings-row strong,.dashboard-app .security-settings strong,.dashboard-app .settings-toggle strong{color:var(--theme-foreground)}
+.dashboard-app :is(.settings-section-heading p,.settings-account-summary>div>span,.settings-row>div:first-child>span,.security-settings>div>span,.settings-toggle small){color:var(--theme-secondary)}
+.dashboard-app[data-theme='light']{
+  --theme-page:color-mix(in srgb,var(--theme-accent,#f97316) 4%,#f7f6f2);
+  --theme-surface:color-mix(in srgb,var(--theme-accent,#f97316) 4%,#fffefa);
+  --theme-raised:color-mix(in srgb,var(--theme-accent,#f97316) 9%,#f1eee7);
+  --theme-soft:color-mix(in srgb,var(--theme-accent,#f97316) 11%,#ece8df);
+  --theme-border:color-mix(in srgb,var(--theme-accent,#f97316) 17%,#e3dfd6);
+  --theme-foreground:#29251f;
+  --theme-secondary:#777168;
+  background:radial-gradient(ellipse at 50% -12%,#fff,transparent 48%),var(--theme-page);
+  color:var(--theme-foreground);
+}
+.dashboard-app[data-theme='light'] :is(.settings-input-row input,.surface-options button,.custom-color-label input,.menu-drawer-heading button){background:var(--theme-surface)}
+.dashboard-app[data-theme='light'] :is(.dashboard-header,.hamburger-button,.welcome-banner,.rail-card,.rail-note,.aside-tip,.aside-progress,.aside-help,.service-card,.activity-empty,.request-list,.notification-card,.profile-card,.settings-card,.empty-card,.large-empty,.dashboard-search,.bottom-nav,.service-modal,.menu-drawer){border-color:var(--theme-border);background-color:var(--theme-surface)}
+.dashboard-app[data-theme='light'] .welcome-banner{background:linear-gradient(110deg,var(--theme-surface),var(--theme-raised) 68%,var(--theme-soft))}
+.dashboard-app[data-theme='light'] .dashboard-menu-header{background:transparent}
+.dashboard-app[data-theme='light'] :is(.hamburger-button,.settings-input-row input,.surface-options button,.custom-color-label input,.menu-drawer-heading button){border-color:var(--theme-border);background:var(--theme-surface)}
+.dashboard-app[data-theme='light'] .rail-note{background:var(--theme-raised)}
+.dashboard-app[data-theme='light'] :is(.aside-tip,.aside-progress){background:var(--theme-raised)}
+.dashboard-app[data-theme='light'] .dashboard-header{background-color:color-mix(in srgb,var(--theme-surface) 90%,transparent)}
+.dashboard-app[data-theme='light'] .menu-drawer-heading{border-color:var(--theme-border);color:var(--theme-foreground)}
+.dashboard-app[data-theme='light'] .menu-item{color:var(--theme-secondary)}
+.dashboard-app[data-theme='light'] .menu-item.active,.dashboard-app[data-theme='light'] .menu-item:hover{background:var(--theme-soft);color:var(--theme-foreground)}
+.dashboard-app[data-theme='light'] .surface-options button{color:var(--theme-secondary)}
+.dashboard-app[data-theme='light'] .surface-options button.selected{color:var(--theme-foreground)}
+.dashboard-app[data-theme='light'] .settings-account-summary strong,.dashboard-app[data-theme='light'] .settings-row strong,.dashboard-app[data-theme='light'] .security-settings strong,.dashboard-app[data-theme='light'] .settings-toggle strong,.dashboard-app[data-theme='light'] .settings-section-heading h2{color:var(--theme-foreground)}
+.dashboard-app[data-theme='light'] :is(.settings-account-summary>div>span,.settings-row>div:first-child>span,.security-settings>div>span,.settings-toggle small,.settings-section-heading p){color:var(--theme-secondary)}

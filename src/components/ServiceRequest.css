@@ -1,0 +1,17 @@
+.service-modal{max-height:calc(100vh - 40px);overflow:auto}
+.service-intake-guidance{margin:10px 0;color:#6f6962;font-size:12px;line-height:1.65}
+.service-request-form{display:grid;gap:8px;margin-top:16px}
+.service-request-form label{color:#38332e;font-size:11px;font-weight:700}
+.service-request-form .service-request-upload{display:grid;gap:6px;margin-top:3px}
+.service-request-upload input{max-width:100%;color:#6f6962;font:inherit;font-size:10px}
+.service-request-upload small{color:#817b73;font-size:10px;font-weight:400;overflow-wrap:anywhere}
+.service-request-form textarea{width:100%;min-height:130px;resize:vertical;padding:11px 12px;border:1px solid #e6e0d9;border-radius:8px;background:#fff;color:#211e1a;font:inherit;font-size:12px;line-height:1.55}
+.service-request-form textarea:focus{outline:2px solid color-mix(in srgb,var(--theme-accent,#f97316) 35%,transparent);border-color:var(--theme-accent,#f97316)}
+.service-request-form .modal-cta{margin-top:3px}
+.service-request-form .modal-cta:disabled{opacity:.65;cursor:wait}
+.service-request-form .modal-cta:focus-visible,.service-modal .modal-close:focus-visible{outline:2px solid #b94a08;outline-offset:3px}
+.service-request-error{margin:0;color:#a83224;font-size:11px;line-height:1.5}
+.service-modal>small{line-height:1.6}
+.admin-service-request-file{margin:8px 0 0;padding:9px 11px;border:1px solid #e8e2d9;border-radius:8px;background:#f7f4ef;font-size:10px;line-height:1.5;overflow-wrap:anywhere}
+.admin-service-request-file a{color:#b94a08;font-weight:700}
+@media(max-width:520px){.modal-backdrop{padding:12px}.service-modal{max-height:calc(100vh - 24px);padding:24px 20px}}

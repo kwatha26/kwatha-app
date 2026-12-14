@@ -1,0 +1,5 @@
+.loan-additional-info-form{display:grid;gap:8px;padding:12px;border:1px solid var(--theme-border,#3b352e);border-radius:9px;background:var(--theme-surface,#1a1917)}
+.loan-additional-info-form>strong{color:var(--theme-foreground,#f4f1ed);font-size:10px}
+.loan-additional-info-form label{display:grid;gap:5px;color:var(--theme-secondary,#aaa39a);font-size:8px;font-weight:650}
+.loan-additional-info-form input,.loan-additional-info-form textarea{width:100%;padding:8px;border:1px solid var(--theme-border,#3b352e);border-radius:7px;background:var(--theme-page,#101010);color:var(--theme-foreground,#f4f1ed);font:inherit;font-size:9px}
+.loan-additional-info-form input[type=file]{min-height:unset}
